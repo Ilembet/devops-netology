@@ -9,3 +9,7 @@ git diff --staged     # показывает застейдженные изме
 
 git commit -m "First commit"
 git status            # working tree clean## DevOps Netology — учебный репозиторий курса
+
+## Что игнорирует .gitignore
+
+Служебные файлы ОС, IDE и логи; в terraform — каталоги .terraform, файлы состояния *.tfstate, файлы переменных *.tfvars (в них часто секреты), crash-логи и override-файлы.
